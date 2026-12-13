@@ -1,35 +1,14 @@
 ---
 name: scientific-method
 description: >-
-  Use this skill whenever someone doubts a number, demands rigorous proof of a
-  cause, or wants something invented and proven — any time a benchmark,
-  metric, ceiling, or root-cause story must be verified rather than trusted,
-  or a limit must be broken with a built, measured mechanism. Typical
-  situations: a measurement looks suspicious ("2x faster but I don't trust
-  it"); an incident needs its true cause before a decision ("the team blames
-  X — confirm it, no guessing"); ANY production incident, outage, brownout,
-  latency/error spike, regression, or "started failing" / "load suddenly went
-  5x" / "every component met spec but it still broke" report where the cause is
-  not yet proven — especially when a recent deploy or change is suspected
-  ("is the deploy to blame", "this coincided with the rollout"), since the
-  obvious suspect is exactly what needs a control case; an asserted ceiling or
-  "impossible" limit needs breaking or proving real; numbers need validation
-  before publishing; a problem needs an invented solution that demonstrably
-  meets acceptance criteria. Runs as a falsification-first campaign —
-  hypotheses, predictions before measurement, controlled experiments,
-  adversarial refutation, calibrated confidence, persistent ledger — with
-  invention as the default continuation: surviving limits get attacked with
-  designed mechanisms, built, measured against tuned baselines, and
-  provenance-searched (claims demonstrated or searched, never asserted).
-  Triggers: "use the scientific method", "prove it", "validate these claims",
-  "verify, don't trust", "are you sure", "root cause this", "root cause and
-  fix", "why did X happen / why is X slow", "diagnose this incident/outage/
-  brownout", "retry storm", "cascading failure", "what caused the regression",
-  "I need real numbers", "falsify", "is it real", "invent", "break the
-  ceiling" — and any incident or any challenge to an asserted number or cause,
-  even unnamed and even when phrased as a routine ask. Use proactively before
-  asserting any ceiling or root cause of your own. Do NOT use for ordinary
-  feature work, refactoring, or one-file questions.
+  Scientific method: verify any number, benchmark, ceiling or root cause instead
+  of trusting it. Triggers: prove it, validate claims, verify do not trust, are you
+  sure, root cause, why is X slow, regression, incident, outage, falsify, is it
+  real, real numbers, invent, break the ceiling, council, peer review, refute,
+  ledger. Falsification first: hypotheses, predictions, controlled experiments,
+  refutation, calibrated confidence, invention past measured limits. Use
+  proactively before asserting a ceiling or root cause. Not for routine feature
+  work.
 ---
 
 # Scientific Method

@@ -1,7 +1,6 @@
 ---
 description: "Attack an asserted limit, ceiling, or claim with designed experiments"
 argument-hint: "[the claim/limit/ceiling to attack, or 'all' for every assertion in scope]"
-disable-model-invocation: true
 allowed-tools: Task
 ---
 

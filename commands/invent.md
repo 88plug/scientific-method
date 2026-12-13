@@ -1,7 +1,6 @@
 ---
 description: "Run a full invention campaign: ideate past a limit, refute, build, measure against acceptance criteria, provenance-search, certify"
 argument-hint: "[the problem to solve or the limit to break, with acceptance criteria if known]"
-disable-model-invocation: true
 allowed-tools: Task
 ---
 
