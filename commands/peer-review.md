@@ -1,7 +1,6 @@
 ---
 description: "True peer review of an invention/finding/design: blind lensed reviewers, rebuttal, revision, area-chair decision"
 argument-hint: "[the invention, finding, design, or document to review]"
-disable-model-invocation: true
 allowed-tools: Task
 ---
 

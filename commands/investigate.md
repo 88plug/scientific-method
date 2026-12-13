@@ -1,7 +1,6 @@
 ---
 description: "Run a full scientific investigation: hypotheses, controlled experiments, verdicts, ledger"
 argument-hint: "[problem or question to investigate]"
-disable-model-invocation: true
 allowed-tools: Task
 ---
 

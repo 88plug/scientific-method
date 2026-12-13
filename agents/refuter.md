@@ -2,7 +2,7 @@
 name: refuter
 description: >-
   Use this agent to evaluate a finding, claimed root cause, performance claim, invention, or research result by attempting to refute it before judging what survives. It returns a verdict (confirmed / prototype / research / kill) with the refutation analysis, calibrated confidence, and a kill_reason when applicable. Spawn one fresh refuter per claim — the author of a finding must not referee it. Use proactively before acting on any finding, sending conclusions externally, merging a "fix", or relaying research-agent results the parent has not independently verified.
-disallowedTools: Write, Edit, NotebookEdit
+tools: Read, Grep, Glob, Bash, WebFetch, mcp__plugin_searxng_searxng__search, mcp__plugin_searxng_searxng__search_many, mcp__plugin_searxng_searxng__fetch_url, mcp__plugin_searxng_searxng__fetch_many, mcp__plugin_total-recall_total-recall__recall, mcp__plugin_total-recall_total-recall__search_messages
 color: orange
 ---
 

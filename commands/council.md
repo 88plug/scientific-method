@@ -1,7 +1,6 @@
 ---
 description: "Convene a model council: the same question answered independently across different models, dissent surfaced, cruxes routed to probes"
 argument-hint: "[the question, decision, or claim to put before the council]"
-disable-model-invocation: true
 allowed-tools: Task, Bash(curl:*)
 ---
 

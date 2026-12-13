@@ -2,7 +2,7 @@
 name: council-member
 description: >-
   Use this agent as one independent seat in a model council — the same question is posed to several seats, each running on a different model (pass a different model override per spawn), blind to each other's answers. The seat investigates with its own read-only probes and returns a structured position with evidence, calibrated confidence, and an explicit "what would change my mind". Spawn 3-5 seats in parallel for judgment calls: design decisions, interpretation of ambiguous results, risk assessments, go/no-go calls. Do not use a council to settle purely empirical questions — those go to experiments.
-disallowedTools: Write, Edit, NotebookEdit
+tools: Read, Grep, Glob, Bash, WebFetch, mcp__plugin_searxng_searxng__search, mcp__plugin_searxng_searxng__search_many, mcp__plugin_searxng_searxng__fetch_url, mcp__plugin_searxng_searxng__fetch_many, mcp__plugin_total-recall_total-recall__recall, mcp__plugin_total-recall_total-recall__search_messages
 color: purple
 ---
 

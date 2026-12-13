@@ -1,7 +1,6 @@
 ---
 description: "Adversarial REFUTE-first review of current findings/claims before they are trusted"
 argument-hint: "[findings to review, or empty to review this conversation's claims]"
-disable-model-invocation: true
 allowed-tools: Task
 ---
 

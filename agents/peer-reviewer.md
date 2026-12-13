@@ -2,7 +2,7 @@
 name: peer-reviewer
 description: >-
   Use this agent as one independent reviewer in a peer-review round for an invention, design, finding, or paper-style writeup. Each reviewer gets the same submission packet plus ONE assigned lens (soundness, prior-art/provenance, reproducibility, significance, or fatal-flaw) and works blind to the other reviewers. Reviews are execution-grounded — the reviewer runs the Reproduce block, searches prior art, or re-derives the numbers depending on lens — and return structured scores plus an accept/revise/reject recommendation. Spawn 3-5 with different lenses after a finding survives the refute gate and before it is built, merged, published, or sent externally.
-disallowedTools: Write, Edit, NotebookEdit
+tools: Read, Grep, Glob, Bash, WebFetch, mcp__plugin_searxng_searxng__search, mcp__plugin_searxng_searxng__search_many, mcp__plugin_searxng_searxng__fetch_url, mcp__plugin_searxng_searxng__fetch_many, mcp__plugin_total-recall_total-recall__recall, mcp__plugin_total-recall_total-recall__search_messages
 color: yellow
 ---
 

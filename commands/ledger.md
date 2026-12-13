@@ -1,7 +1,6 @@
 ---
 description: "Create or update the persistent hypothesis ledger (EXPERIMENTS.md) for this project"
 argument-hint: "[optional: campaign name or 'sync' to backfill from this conversation]"
-disable-model-invocation: true
 allowed-tools: Read, Write, Edit
 ---
 
